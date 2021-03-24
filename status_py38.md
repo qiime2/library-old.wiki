@@ -1,4 +1,4 @@
-# py_38
+# py38
 [![ci](https://github.com/qiime2/qiime2/actions/workflows/ci.yml/badge.svg?branch=py38&event=push)](https://github.com/qiime2/qiime2/actions/workflows/ci.yml?query=branch%3Apy38) qiime2
 
 [![ci](https://github.com/qiime2/q2cli/actions/workflows/ci.yml/badge.svg?branch=py38&event=push)](https://github.com/qiime2/q2cli/actions/workflows/ci.yml?query=branch%3Apy38) q2cli
