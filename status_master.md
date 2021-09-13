@@ -20,7 +20,7 @@
 
 [![ci](https://github.com/qiime2/q2-cutadapt/actions/workflows/ci.yml/badge.svg?branch=master&event=push) q2-cutadapt](https://github.com/qiime2/q2-cutadapt/actions/workflows/ci.yml?query=branch%3Amaster)
 
-[![ci](https://github.com/qiime2/q2galaxy/actions/workflows/ci.yml/badge.svg?branch=master&event=push) q2-galaxy](https://github.com/qiime2/q2galaxy/actions/workflows/ci.yml?query=branch%3Amaster)
+[![ci](https://github.com/qiime2/q2galaxy/actions/workflows/ci.yml/badge.svg?branch=master&event=push) q2galaxy](https://github.com/qiime2/q2galaxy/actions/workflows/ci.yml?query=branch%3Amaster)
 
 [![ci](https://github.com/qiime2/q2-composition/actions/workflows/ci.yml/badge.svg?branch=master&event=push) q2-composition](https://github.com/qiime2/q2-composition/actions/workflows/ci.yml?query=branch%3Amaster)
 
