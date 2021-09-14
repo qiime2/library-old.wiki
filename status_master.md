@@ -52,8 +52,6 @@
 
 [![ci](https://github.com/qiime2/q2-quality-control/actions/workflows/ci.yml/badge.svg?branch=master&event=push) q2-quality-control](https://github.com/qiime2/q2-quality-control/actions/workflows/ci.yml?query=branch%3Amaster)
 
-[![ci](https://github.com/qiime2/q2-feature-classifier/actions/workflows/ci.yml/badge.svg?branch=master&event=push) q2-feature-classifier](https://github.com/qiime2/q2-feature-classifier/actions/workflows/ci.yml?query=branch%3Amaster)
-
 [![ci](https://github.com/qiime2/q2-phylogeny/actions/workflows/ci.yml/badge.svg?branch=master&event=push) q2-phylogeny](https://github.com/qiime2/q2-phylogeny/actions/workflows/ci.yml?query=branch%3Amaster)
 
 [![ci](https://github.com/qiime2/q2-sample-classifier/actions/workflows/ci.yml/badge.svg?branch=master&event=push) q2-sample-classifier](https://github.com/qiime2/q2-sample-classifier/actions/workflows/ci.yml?query=branch%3Amaster)
@@ -61,5 +59,7 @@
 [![ci](https://github.com/qiime2/q2-vsearch/actions/workflows/ci.yml/badge.svg?branch=master&event=push) q2-vsearch](https://github.com/qiime2/q2-vsearch/actions/workflows/ci.yml?query=branch%3Amaster)
 
 ## level 5
+
+[![ci](https://github.com/qiime2/q2-feature-classifier/actions/workflows/ci.yml/badge.svg?branch=master&event=push) q2-feature-classifier](https://github.com/qiime2/q2-feature-classifier/actions/workflows/ci.yml?query=branch%3Amaster)
 
 [![ci](https://github.com/qiime2/q2-longitudinal/actions/workflows/ci.yml/badge.svg?branch=master&event=push) q2-longitudinal](https://github.com/qiime2/q2-longitudinal/actions/workflows/ci.yml?query=branch%3Amaster)
